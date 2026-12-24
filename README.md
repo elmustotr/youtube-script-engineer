@@ -1,3 +1,5 @@
+![A YouTube script page with red-pen corrections, next to the title YouTube Script Engineer](assets/cover.png)
+
 # YouTube Script Engineer
 
 A Claude Skill that audits YouTube scripts against 100 fixed criteria, checks facts, rewrites the weak parts and plans the visuals scene by scene. Built for faceless, documentary, history, science, psychology, finance, educational, storytelling and AI-generated channels, long-form and Shorts, in any language.
@@ -59,6 +61,7 @@ python3 skills/youtube-script-engineer/scripts/score_audit.py examples/sample-au
 youtube-script-engineer/
 ├── README.md
 ├── youtube-script-engineer.skill   (ready to install, built from skills/)
+├── assets/                         (cover and social preview images)
 ├── examples/
 │   ├── sample-script.txt
 │   ├── sample-audit.md
